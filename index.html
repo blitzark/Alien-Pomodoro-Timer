@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🛸 ALIEN POMODORO 🛸</h1>
+            <p class="subtitle">Study with your alien friend from outer space!</p>
+        </header>
+
+        <!-- Streak Warning -->
+        <div id="streakWarning" class="streak-warning hidden">
+            <div class="warning-content">
+                <span class="warning-icon">⚠️</span>
+                <p id="warningText"></p>
+            </div>
+        </div>
+
+        <!-- Alien Character -->
+        <div class="alien-container">
+            <div id="alienCharacter" class="alien">
+                <div class="alien-body">
+                    <div class="alien-eye left"></div>
+                    <div class="alien-eye right"></div>
+                    <div class="alien-mouth"></div>
+                    <div class="alien-antenna">
+                        <div class="antenna-ball"></div>
+                    </div>
+                </div>
+                <div id="crown" class="crown hidden">👑</div>
+            </div>
+            <div id="alienStatus" class="alien-status">Ready to study!</div>
+        </div>
+
+        <!-- Timer Display -->
+        <div class="timer-display">
+            <div id="timerText" class="timer-text">25:00</div>
+            <div id="sessionType" class="session-type">Focus Time</div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">START</button>
+            <button id="pauseBtn" class="btn btn-pause hidden">PAUSE</button>
+            <button id="resetBtn" class="btn btn-reset">RESET</button>
+            <button id="skipBtn" class="btn btn-skip">SKIP</button>
+        </div>
+
+        <!-- Session Selector -->
+        <div class="session-selector">
+            <button class="session-btn active" data-type="focus">
+                <span class="icon">📚</span>
+                <span>Focus</span>
+                <span class="time">25:00</span>
+            </button>
+            <button class="session-btn" data-type="short">
+                <span class="icon">☕</span>
+                <span>Short Break</span>
+                <span class="time">5:00</span>
+            </button>
+            <button class="session-btn" data-type="long">
+                <span class="icon">😴</span>
+                <span>Long Break</span>
+                <span class="time">15:00</span>
+            </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-value" id="crownsToday">0</div>
+                <div class="stat-label">Crowns Today</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🔥</div>
+                <div class="stat-value" id="currentStreak">0</div>
+                <div class="stat-label">Day Streak</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⭐</div>
+                <div class="stat-value" id="totalCrowns">0</div>
+                <div class="stat-label">Total Crowns</div>
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-label">Session Progress</div>
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Explosion Effect -->
+    <div id="explosionEffect" class="explosion-effect hidden">
+        <div class="explosion-content">
+            <div class="explosion-text">💥 BOOM! 💥</div>
+            <p>You missed 3 days! Progress reset!</p>
+            <button id="explosionOkBtn" class="btn btn-start">START OVER</button>
+        </div>
+    </div>
+
+    <!-- Crown Animation Container -->
+    <div id="crownAnimation" class="crown-animation hidden">
+        <div class="crown-big">👑</div>
+        <div class="celebration-text">Great Job!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
